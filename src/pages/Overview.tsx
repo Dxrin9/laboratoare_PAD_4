@@ -16,7 +16,7 @@ export function Overview({ data, today, hour, onToggle }: { data: TrackerData; t
   const stats = summarizeDoses(todayDoses)
   const expiring = data.medicines.filter((medicine) => expirationStatus(medicine.expirationDate, today) === 'expiring-soon')
     .sort((first, second) => first.expirationDate.localeCompare(second.expirationDate))
-  const greeting = hour < 12 ? 'Good morning!' : hour < 18 ? 'Good afternoon!' : 'Good evening!'
+  const greeting = hour < 12 ? 'Good morning!' : hour < 18 ? 'Good afternoon! Students' : 'Good evening!'
   const metrics = [
     { title: 'In inventory', value: data.medicines.length, Icon: Package, tone: 'blue' },
     { title: 'Taken today', value: stats.taken, Icon: CircleCheck, tone: 'green' },

@@ -27,7 +27,7 @@ describe('tracker rules', () => {
 
   it('UT-03 rounds adherence and handles an empty schedule', () => {
     expect(adherence(2, 3)).toBe(67)
-git    expect(adherence(0, 0)).toBe(0)
+    expect(adherence(0, 0)).toBe(0)
   })
 
   it('UT-04 searches medicine names case-insensitively', () => {
